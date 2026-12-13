@@ -1,4 +1,4 @@
-### Juan José Restrepo
+### Juan José Restrepo Londoño
 
 **Tecnólogo en Desarrollo de Software, Full Stack, Mobile, Cloud, DevOps y Automatización con IA**
 
