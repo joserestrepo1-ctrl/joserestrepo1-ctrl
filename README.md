@@ -23,7 +23,7 @@ Complemento mi perfil técnico con formación y experiencia previa en **Asistenc
 * **Lenguajes de programación:** JavaScript (ES6+), TypeScript, Python, Java, Kotlin, PHP, C, C++, SQL, HTML5, CSS3
 * **Frontend y Desarrollo Móvil:** React, Next.js, Android (Android Studio, Navigation)
 * **Backend y APIs:** Node.js, FastAPI, Laravel, Cloudflare Workers (Serverless), APIs REST, Postman
-* **Bases de datos y Analítica:** PostgreSQL, Supabase, MySQL, Oracle,Firebase, Bases de datos vectoriales, Orange (Minería de datos)
+* **Bases de datos y Analítica:** PostgreSQL, Supabase, MySQL, Oracle, Firebase, Bases de datos vectoriales, Orange (Minería de datos)
 * **Nube, Contenedores y DevOps:** Docker, Linux, Terminal / Bash, Google Cloud, DigitalOcean, Grafana Cloud, Despliegue en producción
 * **Automatización e IA:** n8n, Flujos automatizados, Sistemas Multiagente / RAG
 * **Arquitectura, Modelado y Control de Versiones:** Clean Architecture, Código Limpio, Patrones de diseño, UML, Diagramas Entidad-Relación (DER), Git, GitHub, GitLab
