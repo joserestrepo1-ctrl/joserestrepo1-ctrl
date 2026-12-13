@@ -1,6 +1,6 @@
 ### Juan José Restrepo
 
-**Tecnólogo en Desarrollo de Software (en formación) · Full Stack, Mobile, Cloud, DevOps y Automatización con IA**
+**Tecnólogo en Desarrollo de Software· Full Stack, Mobile, Cloud, DevOps y Automatización con IA**
 
 📍 Pereira, Risaralda, Colombia · 🔗 [LinkedIn](https://www.linkedin.com/in/juan-jose-restrepo-londono-5183b2303/) · 🌐 [Red Barrio (App en vivo)](https://redbarrio.jose-restrepo1.workers.dev/) · 🌐 [Condimentos Abby (App en vivo)](https://www.abbyj.me/)
 
